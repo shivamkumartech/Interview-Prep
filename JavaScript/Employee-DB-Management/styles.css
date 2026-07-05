@@ -1,0 +1,211 @@
+/* Simple styling for Employee DB Management */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+    padding: 20px;
+}
+
+#app {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 24px;
+    color: #1e293b;
+}
+
+.createEmployee {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.createEmployee:hover {
+    background-color: #1d4ed8;
+}
+
+/* 2-Column Layout */
+.employee {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 20px;
+}
+
+/* Sidebar List */
+.employee__names {
+    border-right: 1px solid #e2e8f0;
+    padding-right: 20px;
+}
+
+.employee__names__title, 
+.employee__single__title {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    color: #64748b;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.employee__names__list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 450px;
+    overflow-y: auto;
+}
+
+.employee__names--items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.employee__names--items:hover {
+    background-color: #f1f5f9;
+}
+
+.employee__names--items.selected {
+    background-color: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.employeeDelete {
+    font-style: normal;
+    cursor: pointer;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.employeeDelete:hover {
+    background-color: #ef4444;
+    color: white;
+}
+
+/* Detail Area */
+.employee__single {
+    padding-left: 10px;
+}
+
+.employee__single__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 25px;
+}
+
+.employee__single__info img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e2e8f0;
+}
+
+.employee__single__heading {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.employee__single__info span {
+    font-size: 15px;
+    color: #475569;
+}
+
+/* Modal Overlay */
+.addEmployee {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: none; /* Controlled by Javascript */
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+/* Form Styles */
+.addEmployee_create, .addEmployee__create {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 15px;
+}
+
+.addEmployee_create div, .addEmployee__create div {
+    display: flex;
+    gap: 10px;
+}
+
+.addEmployee_create input, .addEmployee__create input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    outline: none;
+}
+
+.addEmployee_create input:focus, .addEmployee__create input:focus {
+    border-color: #2563eb;
+}
+
+.addEmployee_create--submit {
+    background-color: #2563eb;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    border: none !important;
+}
+
+.addEmployee_create--submit:hover {
+    background-color: #1d4ed8;
+}
