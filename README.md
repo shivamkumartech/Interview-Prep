@@ -16,6 +16,7 @@ Interview-Prep/
 │   └── 📊 Progress-Bar/             # Dynamic smooth animated progress bar component
 └── ⚛️ React/
     ├── 🌐 Context-API/              # State management & prop-drilling solutions
+    ├── 🔐 Context-API-2/            # User authentication & profile state with Context API
     ├── 🌙 DarkMode-LightMode/       # Global theme switcher using Context & CSS variables
     ├── 📄 Pagination/               # Client-side API pagination with page controls
     ├── 🌡️ Temperature-Convertor/    # Bidirectional Celsius-Fahrenheit state synchronization
@@ -40,6 +41,7 @@ Interview-Prep/
 | Project | Description | Core Interview Concepts Covered |
 | :--- | :--- | :--- |
 | [**Context API**](./React/Context-API) | Prop-drilling demonstration solved using React Context API. | `createContext`, `useContext`, Provider pattern, State hoisting. |
+| [**Context API 2**](./React/Context-API-2) | User authentication & profile state management using Context API. | `createContext`, `useContext`, Provider pattern, conditional rendering, form state management. |
 | [**Dark / Light Mode**](./React/DarkMode-LightMode) | Theme toggler for multi-component layout using Context API. | Context API, dynamic CSS variables, theme switching logic. |
 | [**Pagination**](./React/Pagination) | Paginated data display fetching live API data with navigation controls. | `useEffect`, API data fetching, dynamic array slicing, state pagination logic. |
 | [**Temperature Converter**](./React/Temperature-Convertor) | Syncs inputs bidirectionally between Celsius and Fahrenheit. | Controlled components, lifted state, mathematical conversion sync. |
